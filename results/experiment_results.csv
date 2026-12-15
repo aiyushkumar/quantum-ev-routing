@@ -1,0 +1,58 @@
+experiment,network_name,num_nodes,num_edges,method,seed,num_qubits,p_reps,noise_label,shots,battery_capacity_kwh,route,charging_nodes,distance_km,energy_kwh,feasible,feasible_probability,optimal_probability,approximation_ratio,feasible_sample_count,execution_time_s,objective_value
+Exp1_5Node,5-Node Urban Corridor,5,6,Dijkstra,,,,Classical,,40.0,0 -> 2 -> 4,,11.0,30.0,False,0.0,,,,0.002182600000196544,11.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Classical MILP,,,,Classical,,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,1.0,1.0,1.0,,0.01146340000013879,14.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.023193359375,0.001708984375,1.0,95.0,4.774142700000084,14.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Noisy QAOA,11.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.0078125,0.0,0.8235294117647058,4.0,9.472050399999716,17.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Ideal QAOA,23.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.002197265625,1.0,93.0,4.943232900000112,14.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Noisy QAOA,23.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.0078125,0.0,0.8235294117647058,4.0,10.085052399999768,17.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Ideal QAOA,42.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.00244140625,1.0,93.0,5.7084930000000895,14.0
+Exp1_5Node,5-Node Urban Corridor,5,6,Noisy QAOA,42.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.005859375,0.0,0.8235294117647058,3.0,9.834687300000041,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Dijkstra,,,,Classical,,40.0,0 -> 2 -> 3 -> 5,,15.0,40.0,False,0.0,,,,6.860000030428637e-05,15.0
+Exp2_6Node,6-Node Metro Grid,6,7,Classical MILP,,,,Classical,,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,1.0,1.0,1.0,,0.0038086000004113885,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Ideal QAOA,11.0,13.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,0.00048828125,0.00048828125,1.0,2.0,3.4815387999997256,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Noisy QAOA,11.0,13.0,2.0,Moderate NISQ,512.0,40.0,,,,,False,0.0,0.0,0.0,0.0,4.9334169000003385,66.89999999999995
+Exp2_6Node,6-Node Metro Grid,6,7,Ideal QAOA,23.0,13.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,0.008056640625,0.008056640625,1.0,33.0,4.959503099999893,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Noisy QAOA,23.0,13.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,0.001953125,0.001953125,1.0,1.0,4.8747198999999455,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Ideal QAOA,42.0,13.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,0.007568359375,0.007568359375,1.0,31.0,4.178443399999196,17.0
+Exp2_6Node,6-Node Metro Grid,6,7,Noisy QAOA,42.0,13.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 5,1,17.0,30.0,True,0.001953125,0.001953125,1.0,1.0,4.4696508999995785,17.0
+Exp3_8Node,8-Node Highway Network,8,10,Dijkstra,,,,Classical,,40.0,0 -> 1 -> 3 -> 5 -> 7,,20.0,50.0,False,0.0,,,,7.790000017848797e-05,20.0
+Exp3_8Node,8-Node Highway Network,8,10,Classical MILP,,,,Classical,,40.0,0 -> 2 -> 4 -> 6 -> 7,"2,4",25.0,40.0,True,1.0,1.0,1.0,,0.005908799999815528,25.0
+Exp3_8Node,8-Node Highway Network,8,10,Ideal QAOA,11.0,18.0,2.0,Ideal,4096.0,40.0,0 -> 2 -> 4 -> 6 -> 7,"2,4",25.0,40.0,True,0.006103515625,0.006103515625,1.0,25.0,18.361998700000186,25.0
+Exp3_8Node,8-Node Highway Network,8,10,Noisy QAOA,11.0,18.0,2.0,Moderate NISQ,256.0,40.0,,,,,False,0.0,0.0,0.0,0.0,72.88659869999992,56.25
+Exp3_8Node,8-Node Highway Network,8,10,Ideal QAOA,23.0,18.0,2.0,Ideal,4096.0,40.0,0 -> 2 -> 4 -> 6 -> 7,"2,4",25.0,40.0,True,0.0048828125,0.0048828125,1.0,20.0,21.56089830000019,25.0
+Exp3_8Node,8-Node Highway Network,8,10,Noisy QAOA,23.0,18.0,2.0,Moderate NISQ,256.0,40.0,,,,,False,0.0,0.0,0.0,0.0,71.24547209999946,56.25
+Exp3_8Node,8-Node Highway Network,8,10,Ideal QAOA,42.0,18.0,2.0,Ideal,4096.0,40.0,0 -> 2 -> 4 -> 6 -> 7,"2,6",25.0,40.0,True,0.005615234375,0.005615234375,1.0,23.0,24.36632329999975,25.0
+Exp3_8Node,8-Node Highway Network,8,10,Noisy QAOA,42.0,18.0,2.0,Moderate NISQ,256.0,40.0,,,,,False,0.0,0.0,0.0,0.0,83.4693129999996,56.25
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,1.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.014404296875,0.00927734375,1.0,59.0,4.199341500000628,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,23.0,14.0,1.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.01708984375,0.012451171875,1.0,70.0,4.5886381999998775,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,42.0,14.0,1.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.001708984375,0.000244140625,1.0,7.0,3.237033899999915,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.023193359375,0.001708984375,1.0,95.0,4.615638100000069,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,23.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.002197265625,1.0,93.0,5.376391400000102,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,42.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.00244140625,1.0,93.0,5.599364300000161,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,3.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.052490234375,0.0078125,1.0,215.0,7.4392425999994884,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,23.0,14.0,3.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.052490234375,0.0009765625,1.0,215.0,7.489988100000119,14.0
+Exp4_Depth_Comparison,5-Node Urban Corridor,5,6,Ideal QAOA,42.0,14.0,3.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.047119140625,0.001708984375,1.0,193.0,7.619572199999311,14.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.023193359375,0.001708984375,1.0,95.0,5.056691100000535,14.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,11.0,14.0,2.0,Low Noise,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.013671875,0.0,0.8235294117647058,7.0,7.624431100000038,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,11.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.0078125,0.0,0.8235294117647058,4.0,7.975793799999337,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,11.0,14.0,2.0,High Noise,512.0,40.0,,,,,False,0.0,0.0,0.0,0.0,8.044450899999902,37.900000000000006
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Ideal QAOA,23.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.002197265625,1.0,93.0,5.793354299999919,14.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,23.0,14.0,2.0,Low Noise,512.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.015625,0.001953125,1.0,8.0,7.816153899999335,14.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,23.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.0078125,0.0,0.8235294117647058,4.0,8.067961400000058,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,23.0,14.0,2.0,High Noise,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.001953125,0.0,0.8235294117647058,1.0,8.744818600000144,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Ideal QAOA,42.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.022705078125,0.00244140625,1.0,93.0,4.867771400000493,14.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,42.0,14.0,2.0,Low Noise,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.01171875,0.0,0.8235294117647058,6.0,7.657768000000033,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,42.0,14.0,2.0,Moderate NISQ,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.005859375,0.0,0.8235294117647058,3.0,8.326149199999236,17.0
+Exp5_Ideal_vs_Noisy,5-Node Urban Corridor,5,6,Noisy QAOA,42.0,14.0,2.0,High Noise,512.0,40.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.001953125,0.0,0.8235294117647058,1.0,7.883251100000052,17.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Dijkstra,,,,Classical,,30.0,0 -> 2 -> 4,,11.0,30.0,False,0.0,,,,0.0002168000000892789,11.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Classical MILP,,,,Classical,,30.0,,,,,False,0.0,0.0,0.0,,0.005218999999669904,
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,2.0,Ideal,4096.0,30.0,,,,,False,0.0,0.0,0.0,0.0,4.4957470999997895,64.79999999999995
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Dijkstra,,,,Classical,,40.0,0 -> 2 -> 4,,11.0,30.0,False,0.0,,,,0.0003223999992769677,11.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Classical MILP,,,,Classical,,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,1.0,1.0,1.0,,0.0039145999999163905,14.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,14.0,2.0,Ideal,4096.0,40.0,0 -> 1 -> 2 -> 4,1,14.0,30.0,True,0.023193359375,0.001708984375,1.0,95.0,4.97328539999944,14.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Dijkstra,,,,Classical,,50.0,0 -> 2 -> 4,,11.0,30.0,False,0.0,,,,6.759999996575061e-05,11.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Classical MILP,,,,Classical,,50.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,1.0,1.0,1.0,,0.0035073999997621286,17.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,16.0,2.0,Ideal,4096.0,50.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.01318359375,0.01318359375,1.0,54.0,8.865905900000143,17.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Dijkstra,,,,Classical,,60.0,0 -> 2 -> 4,,11.0,30.0,False,0.0,,,,7.099999947968172e-05,11.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Classical MILP,,,,Classical,,60.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,1.0,1.0,1.0,,0.00454020000051969,17.0
+Exp6_Battery_Sensitivity,5-Node Urban Corridor,5,6,Ideal QAOA,11.0,16.0,2.0,Ideal,4096.0,60.0,0 -> 1 -> 3 -> 4,"1,3",17.0,30.0,True,0.01318359375,0.01318359375,1.0,54.0,8.53740259999995,17.0

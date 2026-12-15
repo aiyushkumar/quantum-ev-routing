@@ -1,0 +1,30 @@
+{
+  "name": "8-Node Highway Network",
+  "description": "Eight-node regional highway network requiring multi-stop charging optimization when traversing the valley charging corridor.",
+  "directed": false,
+  "default_source": 0,
+  "default_destination": 7,
+  "default_charging_stations": [2, 4, 6],
+  "nodes": [
+    {"id": 0, "name": "City-Origin", "x": 0.0, "y": 1.5},
+    {"id": 1, "name": "West-Pass", "x": 1.6, "y": 2.7},
+    {"id": 2, "name": "Valley-Charger", "x": 1.6, "y": 0.3},
+    {"id": 3, "name": "Ridge-Hill", "x": 3.3, "y": 2.7},
+    {"id": 4, "name": "Lake-Charger", "x": 3.3, "y": 0.3},
+    {"id": 5, "name": "Tech-Park", "x": 5.0, "y": 2.3},
+    {"id": 6, "name": "Metro-Charger", "x": 5.0, "y": 0.5},
+    {"id": 7, "name": "Logistics-Hub", "x": 6.6, "y": 1.5}
+  ],
+  "edges": [
+    {"u": 0, "v": 1, "distance": 5.0, "energy": 20.0, "travel_time": 0.10, "road_cost": 3.0},
+    {"u": 0, "v": 2, "distance": 6.0, "energy": 10.0, "travel_time": 0.13, "road_cost": 1.5},
+    {"u": 1, "v": 3, "distance": 5.0, "energy": 10.0, "travel_time": 0.11, "road_cost": 2.0},
+    {"u": 2, "v": 3, "distance": 6.5, "energy": 10.0, "travel_time": 0.14, "road_cost": 1.5},
+    {"u": 2, "v": 4, "distance": 7.0, "energy": 10.0, "travel_time": 0.15, "road_cost": 1.0},
+    {"u": 3, "v": 5, "distance": 5.0, "energy": 10.0, "travel_time": 0.11, "road_cost": 2.0},
+    {"u": 4, "v": 6, "distance": 6.0, "energy": 10.0, "travel_time": 0.13, "road_cost": 1.5},
+    {"u": 5, "v": 6, "distance": 4.5, "energy": 10.0, "travel_time": 0.10, "road_cost": 1.0},
+    {"u": 5, "v": 7, "distance": 5.0, "energy": 10.0, "travel_time": 0.11, "road_cost": 2.5},
+    {"u": 6, "v": 7, "distance": 6.0, "energy": 10.0, "travel_time": 0.13, "road_cost": 1.5}
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "experiment_date": "2026-12-15 10:21:29 UTC",
+  "seeds": [
+    11,
+    23,
+    42
+  ],
+  "qaoa_depths": [
+    1,
+    2,
+    3
+  ],
+  "default_p_reps": 2,
+  "optimizer_method": "COBYLA",
+  "maxiter": 100,
+  "mixer_type": "xy_constrained",
+  "cvar_alpha": 0.05,
+  "penalty_multiplier": 1.05,
+  "ideal_shots": 4096,
+  "noisy_shots": 512,
+  "noisy_shots_large": 256,
+  "noise_presets": [
+    "Low Noise",
+    "Moderate NISQ",
+    "High Noise"
+  ],
+  "battery_capacities_kwh": [
+    30.0,
+    40.0,
+    50.0,
+    60.0
+  ],
+  "package_versions": {
+    "python": "3.12.6",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "qiskit-optimization": "0.7.0",
+    "qiskit-algorithms": "0.4.0",
+    "networkx": "3.6.1",
+    "numpy": "2.2.1",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "pulp": "4.3.1",
+    "matplotlib": "3.11.1",
+    "plotly": "7.2.0",
+    "streamlit": "1.68.0",
+    "reportlab": "5.1.0"
+  }
+}

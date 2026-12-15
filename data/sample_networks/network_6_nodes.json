@@ -1,0 +1,25 @@
+{
+  "name": "6-Node Metro Grid",
+  "description": "Six-node metropolitan corridor with steep south bypass and two charging hubs (North-Charger and East-Charger).",
+  "directed": false,
+  "default_source": 0,
+  "default_destination": 5,
+  "default_charging_stations": [1, 4],
+  "nodes": [
+    {"id": 0, "name": "Depot", "x": 0.0, "y": 1.5},
+    {"id": 1, "name": "North-Charger", "x": 1.8, "y": 2.8},
+    {"id": 2, "name": "South-Gate", "x": 1.8, "y": 0.2},
+    {"id": 3, "name": "Midtown", "x": 3.5, "y": 1.6},
+    {"id": 4, "name": "East-Charger", "x": 3.6, "y": 0.2},
+    {"id": 5, "name": "Airport", "x": 5.4, "y": 1.5}
+  ],
+  "edges": [
+    {"u": 0, "v": 1, "distance": 6.0, "energy": 10.0, "travel_time": 0.14, "road_cost": 1.5},
+    {"u": 0, "v": 2, "distance": 5.0, "energy": 20.0, "travel_time": 0.10, "road_cost": 2.5},
+    {"u": 1, "v": 3, "distance": 6.0, "energy": 10.0, "travel_time": 0.13, "road_cost": 1.5},
+    {"u": 2, "v": 3, "distance": 5.0, "energy": 10.0, "travel_time": 0.11, "road_cost": 2.0},
+    {"u": 2, "v": 4, "distance": 6.0, "energy": 10.0, "travel_time": 0.14, "road_cost": 1.0},
+    {"u": 3, "v": 5, "distance": 5.0, "energy": 10.0, "travel_time": 0.11, "road_cost": 2.0},
+    {"u": 4, "v": 5, "distance": 7.0, "energy": 10.0, "travel_time": 0.15, "road_cost": 1.5}
+  ]
+}
